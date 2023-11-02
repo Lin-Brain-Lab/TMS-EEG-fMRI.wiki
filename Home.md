@@ -16,7 +16,7 @@ The demonstration will show how to get the resting motor threshold on FDI muscle
 
 [[https://github.com/Lin-Brain-Lab/TMS-fMRI/blob/main/images/BrainSight_project.png|alt=octocat]]
 
-> Create a new session and select IOBox. Now you'll see two traces of EMG responses. As we usually only record from one paired channel, uncheck the one that won't record.
+> Create a new online session and select IOBox. Now you'll see two traces of EMG responses. As we usually only record from one paired channels, uncheck the one that won't record.
 
 [[https://github.com/Lin-Brain-Lab/TMS-fMRI/blob/main/images/BrainSight_session.png|alt=octocat]]
 
